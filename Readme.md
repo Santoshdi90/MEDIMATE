@@ -134,5 +134,5 @@ The Vite development server will start and be available at **`http://localhost:5
 
 ## 🧑‍💻 Author
 
-**Santosh Savalgi**  
+**Santosh**  
 GitHub Repository: [https://github.com/Santoshdi90/MEDIMATE.git](https://github.com/Santoshdi90/MEDIMATE.git)
